@@ -1,0 +1,20 @@
+{
+  "name": "TempoBieg – Kalkulator Biegowy",
+  "short_name": "TempoBieg",
+  "description": "Kalkulator tempa biegu, bieżni i odcinków działający offline.",
+  "start_url": "/TempoBieg/",
+  "scope": "/TempoBieg/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090a0d",
+  "theme_color": "#090a0d",
+  "lang": "pl",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
